@@ -1,0 +1,8 @@
+# patient-level data and results
+output/
+*.csv
+!drug_class_map.csv
+*.rds
+*.RData
+.Rhistory
+Rplots.pdf
